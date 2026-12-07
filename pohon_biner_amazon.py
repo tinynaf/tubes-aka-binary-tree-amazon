@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 st.title("🌳 Traversal Pohon Biner: Preorder, Inorder & Postorder")
-st.caption("Studi kasus: Penelusuran katalog produk dan analisis kompleksitas waktu Big O(n) pada dataset Amazon Products 2023")
+st.caption("Studi kasus: Penelusuran katalog produk dan analisis kompleksitas waktu BigO (n) pada dataset Amazon Products 2023")
 
 st.markdown("**Tim Pengembang:**")
 st.markdown(
@@ -121,8 +121,8 @@ def jalankan_traversal(bst, jenis):
     return hasil, durasi_ms
 
 
-st.title("Traversal Pohon Biner (*Preorder*, *Inorder*, *Postorder*) — Katalog Amazon 2023")
-st.caption("Analisis algoritma dan kompleksitas waktu traversal $O(n)$ menggunakan data sampel CSV.")
+st.title("Traversal Pohon Biner *Preorder*, *Inorder*, & *Postorder* — Amazon Products 2023")
+st.caption("Analisis algoritma dan kompleksitas waktu traversal BigO(n) menggunakan data sampel CSV.")
 
 try:
     df = muat_data(DATA_FILE)
@@ -186,7 +186,7 @@ st.divider()
 st.subheader("Benchmark Kompleksitas Waktu Traversal $O(n)$")
 st.write(
     "Traversal pohon biner mengunjungi setiap node tepat satu kali sehingga pertumbuhan waktunya "
-    "mengikuti orde linear $O(n)$ terhadap jumlah data."
+    "mengikuti orde linear BigO (n) terhadap jumlah data."
 )
 
 if st.button("Jalankan Benchmark"):
