@@ -13,6 +13,28 @@ sys.setrecursionlimit(100000)
 BATAS_N_MAKS = 10000
 DATA_PATH = Path(__file__).resolve().parent / "amazon_products_sample.csv"
 
+st.set_page_config(
+    page_title="Traversal Pohon Biner - O(n)",
+    page_icon="🌳",
+    layout="wide",
+)
+
+st.markdown(
+    """
+    <style>
+        .block-container {
+            max-width: 96%;
+            padding-top: 2rem;
+            padding-bottom: 2.5rem;
+        }
+        div[data-testid="stVerticalBlockBorderWrapper"] {
+            border-radius: 10px;
+        }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 st.title("🌳 Traversal Pohon Biner: Iteratif vs Rekursif")
 st.caption(
     "Studi kasus: menyusun struktur hierarki kategori & sub-kategori produk "
@@ -22,9 +44,9 @@ st.caption(
 
 st.markdown(
     """
-**Tim Pengembang:**  
-- **Nafidhiya Alistiani** (`103012500134`)  
-- **Najwa Calista Aqilah** (`103012500213`)  
+**Tim Pengembang:**
+- **Nafidhiya Alistiani** (`103012500134`)
+- **Najwa Calista Aqilah** (`103012500213`)
 - **Raynisa Zahra** (`103012500122`)
 """
 )
@@ -52,11 +74,10 @@ def acak_kategori():
         st.session_state["filter_kategori"] = random.choice(pilihan)
 
 
-c1, c2, c3, c4 = st.columns([2.2, 1.0, 1.4, 1.2])
+c1, c2, c3, c4 = st.columns([2.4, 1.0, 1.2, 1.2], vertical_alignment="bottom")
 with c1:
     kategori_terpilih = st.selectbox("Kategori Utama", daftar_kategori, key="filter_kategori")
 with c2:
-    st.write("")
     st.button("Acak Kategori", use_container_width=True, on_click=acak_kategori)
 
 df_sumber = (
