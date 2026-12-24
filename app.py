@@ -13,16 +13,20 @@ sys.setrecursionlimit(100000)
 BATAS_N_MAKS = 10000
 DATA_PATH = Path(__file__).resolve().parent / "amazon_products_sample.csv"
 
-st.set_page_config(page_title="Traversal Pohon Biner - O(n)", layout="wide")
-st.title("Traversal Pohon Biner: Iteratif vs Rekursif")
+st.title("🌳 Traversal Pohon Biner: Iteratif vs Rekursif")
 st.caption(
-    "Studi kasus: pengelompokan kategori dan sub-kategori produk Amazon 2023 "
-    "menggunakan pohon biner (tanpa pre-sort, kompleksitas waktu O(n))."
+    "Studi kasus: menyusun struktur hierarki kategori & sub-kategori produk "
+    "sebagai pohon biner lalu menelusurinya (Preorder, Inorder, Postorder) "
+    "pada dataset Amazon Products 2023 dengan kompleksitas waktu O(n)"
 )
+
 st.markdown(
-    "Tim: **Nafidhiya Alistiani** (`103012500134`), "
-    "**Najwa Calista Aqilah** (`103012500213`), "
-    "**Raynisa Zahra** (`103012500122`)."
+    """
+**Tim Pengembang:**  
+- **Nafidhiya Alistiani** (`103012500134`)  
+- **Najwa Calista Aqilah** (`103012500213`)  
+- **Raynisa Zahra** (`103012500122`)
+"""
 )
 
 
