@@ -7,7 +7,7 @@ Aplikasi web sederhana menggunakan **streamlit** untuk membandingkan kecepatan d
 - **Najwa Calista Aqilah** (`103012500213`)
 - **Raynisa Zahra** (`103012500122`)
 
-## Isi Folder (Biar Gampang Dicari)
+## Isi Setiap Folder 
 - `app.py` — Halaman utama aplikasi web Streamlit.
 - `amazon_products_sample.csv` — Data contoh produk Amazon 2023.
 - `requirements.txt` — Daftar paket Python yang wajib di-*install*.
@@ -19,9 +19,9 @@ Aplikasi web sederhana menggunakan **streamlit** untuk membandingkan kecepatan d
   - `benchmark.py` — Menghitung rata-rata waktu proses (dengan *warmup* dulu biar angka awalnya nggak loncat).
 
 ## Cara Kerja Singkat
-- Data tidak diurutkan dulu sebelum masuk pohon, tapi diacak pakai `seed=42` supaya bentuk pohonnya lebih seimbang dan hasilnya selalu sama saat diulang.
-- Batas jumlah data maksimal **10.000** (bawaannya **2.500**).
-- Waktu yang ditampilkan adalah **rata-rata per 1 kali jalan** (bawaannya 10 kali ulangan setelah 1 kali pemanasan/*warmup*).
+- Data tidak diurutkan dulu sebelum masuk pohon, tetapi diacak menggunakan `seed=42` agar bentuk pohonnya lebih seimbang dan hasilnya selalu sama saat diulang
+- Batas jumlah data maksimal **10.000** (defaultnya **2.500**)
+- Waktu yang ditampilkan adalah **rata-rata per 1 kali jalan** (defaultnya 10 kali ulangan setelah 1 kali pemanasan/*warmup*)
 
 ## Cara Menjalankan
 
