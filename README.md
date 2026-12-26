@@ -9,7 +9,7 @@ Aplikasi web sederhana menggunakan **streamlit** untuk membandingkan kecepatan d
 
 ## Isi Setiap Folder 
 - `app.py` — Halaman utama aplikasi web Streamlit.
-- `amazon_products_sample.csv` — Data contoh produk Amazon 2023.
+- `amazon_products_sample.csv` — Data contoh produk Amazon 2023 dari kagle yang diberikan.
 - `requirements.txt` — Daftar paket Python yang wajib di-*install*.
 - `archive/pohon_biner_amazon.py` — Versi kode lama yang disimpan sebagai arsip.
 - `src/` — Kumpulan modul inti program:
