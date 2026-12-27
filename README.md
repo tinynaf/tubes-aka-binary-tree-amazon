@@ -1,8 +1,10 @@
-# Analisis Traversal Pohon Biner (Amazon Products 2023) 
-
-# tubes-aka-binary-tree-amazon
+# Analisis Traversal Pohon Biner (Amazon Products 2023)
 
 Aplikasi web Streamlit untuk membandingkan waktu eksekusi traversal pohon biner (**Preorder**, **Inorder**, **Postorder**) secara **Iteratif** dan **Rekursif** pada dataset **Amazon Products 2023**.
+
+## Tautan
+- **Live Streamlit App:** https://tubes-aka-binary-tree-amazon-ehljk3wcxdns5ew7aug3bh.streamlit.app/
+- **Repositori GitHub:** https://github.com/tinynaf/tubes-aka-binary-tree-amazon
 
 ## Anggota Kelompok
 - **Nafidhiya Alistiani** (`103012500134`)
